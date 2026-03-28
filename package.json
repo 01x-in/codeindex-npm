@@ -1,0 +1,33 @@
+{
+  "name": "codeindex",
+  "version": "0.0.1",
+  "description": "Structural knowledge graph for AI coding agents. Query symbols, references, callers, and dependency chains via MCP tools instead of reading raw files.",
+  "keywords": [
+    "ast",
+    "tree-sitter",
+    "ast-grep",
+    "mcp",
+    "code-intelligence",
+    "knowledge-graph",
+    "claude-code",
+    "cursor",
+    "codex",
+    "ai-coding",
+    "structural-search",
+    "codebase-index"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/01x-in/codeindex"
+  },
+  "homepage": "https://codeindex.cc",
+  "bin": {
+    "codeindex": "./bin/codeindex.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ]
+}
